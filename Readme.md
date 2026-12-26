@@ -70,7 +70,7 @@ For previous versions and release notes, visit the [Releases Page](https://githu
 
 ## 🚧 Development Status
 
-\<kbd>UNDER ACTIVE DEVELOPMENT\</kbd>
+UNDER ACTIVE DEVELOPMENT
 
 Monday Clip is still a work in progress.
 
