@@ -1,5 +1,7 @@
 # 🎮 Monday Clip
 
+<img width="967" height="682" alt="image" src="https://github.com/user-attachments/assets/1b5b711c-b79a-4530-92dd-bd370810e3f3" />
+
 ### Capture more. Consume less. Game without compromise.
 
 **Monday Clip** is a lightweight, performance-focused game clipping application built with **Rust**, designed to capture your best gaming moments without consuming excessive system resources.
@@ -85,10 +87,4 @@ Expect more optimizations, new features, and improvements in future updates.
 
 ---
 
-\<p align="center">
-&#x20; \*\*Monday Clip\*\*
-&#x20; \<br>
-&#x20; Capture more. Consume less.
-&#x20; \<br>
-&#x20; \<i>Made for gamers who value performance.\</i>
-\</p>
+
