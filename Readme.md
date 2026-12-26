@@ -1,32 +1,94 @@
-# 🎮 Lightweight Game Clipper
+# 🎮 Monday Clip
 
-A lightweight, performance-focused game clipping application designed to capture your best gaming moments without eating up your system resources.
+### Capture more. Consume less. Game without compromise.
 
-Built with efficiency in mind, this application delivers smooth gameplay recording while maintaining significantly lower RAM usage compared to traditional clipping software like Medal.
+**Monday Clip** is a lightweight, performance-focused game clipping application built with **Rust**, designed to capture your best gaming moments without consuming excessive system resources.
 
-## ⚡ Why Choose This?
+Inspired by applications like Medal, Monday Clip aims to deliver a smooth, high-quality clipping experience while keeping memory usage remarkably low.
 
-- **Extremely Lightweight** — Uses only ~82 MB RAM when minimized to the system tray.
-- **Efficient Performance** — Around 180 MB RAM usage when the application is open.
-- **High-Quality Recording** — Supports recording clips up to 1440p at 120 FPS.
-- **Smooth Clipping Experience** — Capture your best gaming moments without unnecessary resource overhead.
-- **Built for Gamers** — Keep your resources focused on what matters: your games.
+## ⚡ Built for Performance
 
-## 📊 RAM Usage Comparison
+Why let your clipping software consume resources that could be used by your games?
 
-| Application | System Tray | Open |
-|---|---:|---:|
-| This Application | ~82 MB | ~180 MB |
-| Medal | 600 MB+ | 600 MB+ |
+Monday Clip is built with **Rust**, focusing on performance, memory efficiency, and lightweight background operation.
 
-**Up to 86%+ less RAM usage** compared to Medal, based on the observed usage figures.
+### 📊 RAM Usage Comparison
 
-## 🚧 Development Status
+| Application     | System Tray |         Open |
+| :-------------- | ----------: | -----------: |
+| **Monday Clip** | **\~82 MB** | **\~180 MB** |
+| Medal           |     600 MB+ |      600 MB+ |
 
-This project is currently under active development.
+### 🚀 RAM Efficiency
 
-Features, performance, and overall user experience are continuously being improved. More updates and improvements are coming!
+- **86%+ less RAM usage** when minimized to the system tray.
+- **70%+ less RAM usage** when the application is open.
+
+*Based on observed RAM usage. Actual results may vary depending on system configuration, recording settings, and application activity.*
 
 ---
 
-**Capture more. Consume less. Game without compromise.**
+## ✨ Features
+
+- 🦀 **Rust-Powered** — Built with Rust for performance and memory efficiency.
+- 🪶 **Extremely Lightweight** — Uses approximately 82 MB RAM when minimized to the system tray.
+- ⚡ **Low Resource Consumption** — Approximately 180 MB RAM when the application is open.
+- 🎥 **High-Quality Clipping** — Supports recording up to 1440p at 120 FPS.
+- 🎮 **Smooth Gameplay Capture** — Designed to capture your best gaming moments smoothly.
+- 🔧 **Continuous Optimization** — Performance and features are actively being improved.
+
+---
+
+## 🛠️ Technology & Development
+
+Monday Clip is built using **Rust**, with a strong focus on efficient resource management and performance.
+
+Development is assisted by **Claude (Anthropic)**, which helps with implementation, problem-solving, debugging, and code development.
+
+### Development Tools
+
+- **Rust** — Core programming language.
+- **Claude** — AI-assisted development.
+
+---
+
+## 📥 Download & Installation
+
+Ready to try Monday Clip?
+
+### Latest Release
+
+Download the latest version directly from GitHub:
+
+[**⬇️ Download Monday Clip – Latest Release**](https://github.com/Nyoibo06/monday-clip/releases/latest)
+
+For previous versions and release notes, visit the [Releases Page](https://github.com/Nyoibo06/monday-clip/releases).
+
+---
+
+## 🚧 Development Status
+
+\<kbd>UNDER ACTIVE DEVELOPMENT\</kbd>
+
+Monday Clip is still a work in progress.
+
+Features, stability, performance, and overall user experience are continuously being improved.
+
+Expect more optimizations, new features, and improvements in future updates.
+
+---
+
+## 🙏 Acknowledgements
+
+- [Anthropic Claude](https://www.anthropic.com/claude) — AI-assisted development.
+- [Rust](https://www.rust-lang.org/) — The programming language powering Monday Clip.
+
+---
+
+\<p align="center">
+&#x20; \*\*Monday Clip\*\*
+&#x20; \<br>
+&#x20; Capture more. Consume less.
+&#x20; \<br>
+&#x20; \<i>Made for gamers who value performance.\</i>
+\</p>
