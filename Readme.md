@@ -1,6 +1,7 @@
 # 🎮 Monday Clip
 
-<img width="967" height="682" alt="image" src="https://github.com/user-attachments/assets/1b5b711c-b79a-4530-92dd-bd370810e3f3" />
+<img width="1178" height="832" alt="Gemini_Generated_Image_9db72cbd2e640eb9" src="https://github.com/user-attachments/assets/c78cee94-9dea-4599-b859-69b0aba830f3" />
+
 
 ### Capture more. Consume less. Game without compromise.
 
