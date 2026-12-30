@@ -15,13 +15,6 @@ Why let your clipping software consume resources that could be used by your game
 
 Monday Clip is built with **Rust**, focusing on performance, memory efficiency, and lightweight background operation.
 
-### 📊 RAM Usage Comparison
-
-| Application     | System Tray |         Open |
-| :-------------- | ----------: | -----------: |
-| **Monday Clip** | **\~82 MB** | **\~180 MB** |
-| Medal           |     600 MB+ |      600 MB+ |
-
 ### 🚀 RAM Efficiency
 
 - **86%+ less RAM usage** when minimized to the system tray.
