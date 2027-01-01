@@ -1,84 +1,93 @@
-# 🎮 Monday Clip
+<div align="center">
+<img width="200" height="200" alt="90b102b5-5d7f-465a-968f-0663bb94e0cb" src="https://github.com/user-attachments/assets/07734966-d64b-4c48-b1a1-abfcd59ffcc3" />
 
-<img width="1178" height="832" alt="Gemini_Generated_Image_9db72cbd2e640eb9" src="https://github.com/user-attachments/assets/c78cee94-9dea-4599-b859-69b0aba830f3" />
+# Monday.Clip
 
+A small game clipper for Windows. Play first, save the moment after it happens.
 
-### Capture more. Consume less. Game without compromise.
+[Download the latest release](https://github.com/Nyoibo06/monday-clip/releases/latest)
 
-**Monday Clip** is a lightweight, performance-focused game clipping application built with **Rust**, designed to capture your best gaming moments without consuming excessive system resources.
-
-Inspired by applications like Medal, Monday Clip aims to deliver a smooth, high-quality clipping experience while keeping memory usage remarkably low.
-
-## ⚡ Built for Performance
-
-Why let your clipping software consume resources that could be used by your games?
-
-Monday Clip is built with **Rust**, focusing on performance, memory efficiency, and lightweight background operation.
-
-### 🚀 RAM Efficiency
-
-- **86%+ less RAM usage** when minimized to the system tray.
-- **70%+ less RAM usage** when the application is open.
-
-*Based on observed RAM usage. Actual results may vary depending on system configuration, recording settings, and application activity.*
+</div>
 
 ---
 
-## ✨ Features
+## About
 
-- 🦀 **Rust-Powered** — Built with Rust for performance and memory efficiency.
-- 🪶 **Extremely Lightweight** — Uses approximately 82 MB RAM when minimized to the system tray.
-- ⚡ **Low Resource Consumption** — Approximately 180 MB RAM when the application is open.
-- 🎥 **High-Quality Clipping** — Supports recording up to 1440p at 120 FPS.
-- 🎮 **Smooth Gameplay Capture** — Designed to capture your best gaming moments smoothly.
-- 🔧 **Continuous Optimization** — Performance and features are actively being improved.
+Monday.Clip sits in the system tray and keeps the last stretch of your gameplay ready. When something worth keeping happens, press the hotkey and it is saved as an MP4.
+
+It is a single program of about 5 MB, written in Rust. There is nothing to install and no account to create.
+
+## Preview
+
+<div align="center">
+
+<img width="716" height="418" alt="ui prev 1" src="https://github.com/user-attachments/assets/64f702ca-d43b-49a3-8244-ec8e91c6fc1d" />
+
+<br><br>
+
+<img width="716" height="418" alt="ui prev 2" src="https://github.com/user-attachments/assets/25da9ff5-a667-4d2a-9835-40878ed0fdfc" />
+
+
+</div>
+
+## What it does
+
+**Recording**
+
+- Saves the last 30 seconds, 1 minute, 5 minutes or 10 minutes
+- Uses your graphics card's hardware encoder (H.264 or HEVC)
+- Records up to your screen resolution, at 30, 60 or 120 FPS
+- Captures all PC sound or the game only, with an optional microphone
+- Can stay asleep until a game is running
+
+**Your clips**
+
+- Sorted into one folder per game
+- Search, filter, rename and delete from inside the app
+- Trim without re-encoding, so there is no quality loss
+- Make a smaller copy that fits Discord's 20 MB limit, ready to paste
+- Upload to YouTube as private, unlisted or public, by hand or after you close the game
+
+## Why Monday.Clip
+
+Many clipping tools come bundled with a platform: a sign-in, a feed, a launcher. Monday.Clip only records, organizes and shares.
+
+| | |
+| --- | --- |
+| **Small** | One executable, no installer |
+| **Yours** | Clips are plain MP4 files in a folder you choose |
+| **Private** | Nothing is uploaded unless you connect YouTube and ask for it |
+| **Easy on memory** | The replay buffer is kept on disk, not in RAM |
+| **Quiet** | Works from the tray while the window is closed |
+
+## Getting started
+
+1. Download `Monday.Clip.exe` from the [releases page](https://github.com/Nyoibo06/monday-clip/releases/latest).
+2. Put it in a folder you plan to keep it in, then open it.
+3. Choose your settings and start recording.
+4. Press the hotkey in game. The default is `F8`, and you can change it in Settings.
+
+Clips are saved to `Videos\Clips` unless you pick another folder.
+
+The executable is not code-signed, so Windows SmartScreen may warn you the first time. Download it only from this repository.
+
+## Requirements
+
+- Windows 10 (version 2004 or newer) or Windows 11
+- A graphics card with a hardware video encoder (NVIDIA, AMD or Intel)
+
+## Updates
+
+The app checks this repository for new releases. Updating takes one click, and the download is verified against its SHA-256 hash before it replaces the old version.
+
+## Feedback
+
+Found a problem? In the app, open **Settings > App > Copy error report**, then paste it into a new [issue](https://github.com/Nyoibo06/monday-clip/issues).
 
 ---
 
-## 🛠️ Technology & Development
+<div align="center">
 
-Monday Clip is built using **Rust**, with a strong focus on efficient resource management and performance.
+Made by Glegol
 
-Development is assisted by **Claude (Anthropic)**, which helps with implementation, problem-solving, debugging, and code development.
-
-### Development Tools
-
-- **Rust** — Core programming language.
-- **Claude** — AI-assisted development.
-
----
-
-## 📥 Download & Installation
-
-Ready to try Monday Clip?
-
-### Latest Release
-
-Download the latest version directly from GitHub:
-
-[**⬇️ Download Monday Clip – Latest Release**](https://github.com/Nyoibo06/monday-clip/releases/latest)
-
-For previous versions and release notes, visit the [Releases Page](https://github.com/Nyoibo06/monday-clip/releases).
-
----
-
-## 🚧 Development Status
-
-UNDER ACTIVE DEVELOPMENT
-
-Monday Clip is still a work in progress.
-
-Features, stability, performance, and overall user experience are continuously being improved.
-
-Expect more optimizations, new features, and improvements in future updates.
-
----
-
-## 🙏 Acknowledgements
-
-- [Anthropic Claude](https://www.anthropic.com/claude) — AI-assisted development.
-- [Rust](https://www.rust-lang.org/) — The programming language powering Monday Clip.
-
----
-
-
+</div>
